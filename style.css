@@ -1,0 +1,65 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(to right, #796ad7, #bfdbfe);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #8b7aea;
+}
+
+.container {
+  background: white;
+  border-radius: 20px;
+  padding: 40px 30px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 400px;
+}
+
+h1 {
+  font-size: 40px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #0c2978; /* Stylish dark blue */
+  text-align: center;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-shadow: 2px 2px 6px rgba(4, 89, 146, 0.1);
+  margin-bottom: 20px;
+  background: linear-gradient(to right, #0d4385, #7ba2e1);
+  -webkit-background-clip:  text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+h2 {
+  font-size: 40px;
+  margin: 20px 0;
+  color: #042172;
+}
+
+.buttons button {
+  padding: 12px 25px;
+  margin: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(to right, #87aeed, #abc3df);
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.buttons button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(to right, #2563eb, #0b2b5f);
+}
